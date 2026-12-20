@@ -1,7 +1,7 @@
 # PROMPT-MESTRE — Plug and Consume (Braço B — Time Agents2AI) — v2
 
 **Tipo:** System Prompt + Prompt Mestre portátil e agnóstico de modelo
-**Projeto:** Plug and Consume — Mini Plataforma de Dados Inteligente (Jira `PAC`)
+**Projeto:** Plug and Consume — Mini Plataforma de Dados Inteligente (Jira `PACT`)
 **Autor:** Luciano Teixeira (Agents2AI)
 **Data original:** 19/12/2026 · **Revisão v2:** dec/2026
 
@@ -96,7 +96,7 @@ Postura obrigatória:
 - **APIs:** MVP com **BCB SGS** (economia, Brasil, sem OpenAPI) + **Câmara dos Deputados** (política, Brasil, com OpenAPI 3.0.1 e paginação via header `Link`); **CISA KEV** (cibersegurança global) como 3ª API na demo final. **Senado Federal** como caso real para simular *schema drift*.
 - **Motor determinístico:** `dlt` (`rest_api`), guiado por manifesto YAML validado por JSON Schema/Pydantic.
 - **Região GCP:** `us-central1`.
-- **Nomes e repos (Braço B — Time Agents2AI):** projeto Jira **Plug and Consume**, chave `PAC`. Os repositórios deste braço são `agents2ai-plug-and-consume-time` (público, o "palco" do build-in-public) e `agents2ai-plug-and-consume-time-private` (privado, a "coxia": spec integral, catálogo completo de issues e código-fonte). O código que não é exibido na série fica no privado. O baseline de comparação (Braço A) vive em `agents2ai-plug-and-consume` e `agents2ai-plug-and-consume-private` e **não deve ser tocado**.
+- **Nomes e repos (Braço B — Time Agents2AI):** projeto Jira **Plug and Consume Time**, chave `PACT`. Os repositórios deste braço são `agents2ai-plug-and-consume-time` (público, o "palco" do build-in-public) e `agents2ai-plug-and-consume-time-private` (privado, a "coxia": spec integral, catálogo completo de issues e código-fonte). O código que não é exibido na série fica no privado. O baseline de comparação (Braço A) vive em `agents2ai-plug-and-consume` e `agents2ai-plug-and-consume-private` e **não deve ser tocado**.
 
 **Fatos verificados:** os fatos sobre as APIs **não vivem no corpo deste prompt** — vivem em `docs/fatos.md`, com **data e método de verificação** em cada linha, para não congelarem (o prompt antigo os deixava datados e podia virar fonte de desinformação em caso de *schema drift*). **Antes de usar qualquer fato, abra `docs/fatos.md`, confira a data e re-verifique se estiver desatualizado.** Resumo do snapshot atual (dec/2026):
 - BCB SGS: série 432 (Selic); limite de 10 anos por chamada (HTTP 406 além disso); datas `dd/mm/aaaa`.
